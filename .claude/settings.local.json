@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add CLAUDE.md index.html about.html contact.html)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
